@@ -1,5 +1,3 @@
-# Random-Quote-Generator
-Random Quote Generator
 # Random Quote Generator
 
 **Автор:** Харисов Марсель
