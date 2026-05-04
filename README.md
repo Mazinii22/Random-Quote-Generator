@@ -22,3 +22,12 @@ Random Quote Generator — это приложение на Python с графи
 
 - Python 3.7 или выше
 - Стандартные библиотеки Python (tkinter, json, random, os, datetime)
+Запуск
+
+```bash
+# Клонирование репозитория
+git clone https://github.com/yourusername/RandomQuoteGenerator.git
+cd RandomQuoteGenerator
+
+# Запуск приложения
+python quote_generator.py
